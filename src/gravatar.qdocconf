@@ -6,7 +6,6 @@ description = Gravatar provides API to gravatar support.
 
 documentationinheaders = true
 
-headerdirs += .
 sourcedirs += .
 
 outputformats = HTML
