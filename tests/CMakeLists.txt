@@ -9,5 +9,4 @@ target_link_libraries(
     KPim6::Gravatar
     KF6::I18n
     Qt::Widgets
-    KF6::CoreAddons
 )
