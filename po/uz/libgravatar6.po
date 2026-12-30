@@ -20,7 +20,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Gravatar"
-msgstr "Gravatarʼni sozlaş"
+msgstr "Gravatarni sozlaş"
 
 #: widgets/gravatarconfiguresettingswidget.cpp:31
 #, kde-format
@@ -33,14 +33,14 @@ msgstr "Standart tasvirdan foydalaniş"
 #, kde-format
 msgctxt "@option:check"
 msgid "Use Libravatar"
-msgstr "Libravatarʼdan foydalaniş"
+msgstr "Libravatardan foydalaniş"
 
 #: widgets/gravatarconfiguresettingswidget.cpp:39
 #: widgets/gravatardownloadpixmapwidget.cpp:39
 #, kde-format
 msgctxt "@option:check"
 msgid "Fallback to Gravatar"
-msgstr "Gravatarʼga qaytiş"
+msgstr "Gravatarga qaytiş"
 
 #: widgets/gravatarconfiguresettingswidget.cpp:47
 #, kde-format
